@@ -1,4 +1,4 @@
-# 共同制作3
+# 共同制作AEC2021
 現在進行中の共同制作、「アクエディコラボレーション2021（仮題）」の非公式Wikiです。
 ![title](https://user-images.githubusercontent.com/58406478/103166984-a6606300-486a-11eb-9b40-0479fc67f2e2.png)
 
