@@ -20,7 +20,7 @@
 ## 締め切り
 特に無し。（2021/1/13現在）
 ただしステージの数に関しては締め切りがあるようです。
-[スプレッドシート](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=511264648)をご覧ください。
+[スプレッドシート（ワールドマップ）](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=1639104601)をご覧ください。
 
 ## 注意点
 * コモンパレットは編集禁止です。独自でキャラを作りたい場合、ステージパレットにてお願いします。ただ、有用なシステムやギミックはバージョンアップの際に予告なく追加されることがあります。ご了承ください。
