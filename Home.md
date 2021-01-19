@@ -3,9 +3,10 @@
 ![title](https://user-images.githubusercontent.com/58406478/103166984-a6606300-486a-11eb-9b40-0479fc67f2e2.png)
 
 ## 最新情報
-* 2021/1/13　エディターv1.07パッチ公開。
-* 2020/12/27 エディターv1.01パッチ公開。
-* 2020/12/26 エディターv1.00公開。
+* 2021/1/19 v1.08パッチ公開
+* 2021/1/13　v1.07パッチ公開。
+* 2020/12/27 v1.01パッチ公開。
+* 2020/12/26 v1.00公開。
 
 ## ダウンロード
 最新のバージョンのみここでは表示します。
@@ -13,7 +14,7 @@
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [エディターv1.00](https://drive.google.com/file/d/1UqKtIK3oAauY_QMT_j1bHWeAwVW0En7k/view?usp=sharing)
-* [v1.07パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=142)
+* [v1.08パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=155)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
