@@ -29,3 +29,4 @@
 ## 連絡先など
 * ステージリスト等：[スプレッドシート](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=511264648)
 * 相談・報告：[New勝手に日記BBS「AEC2021開発室」](http://hiyokko.sakura.ne.jp/patio/patio.cgi?read=202&ukey=0)
+* AEC2021制作部（discord）:[新アクエディBBS](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=1)のどこかに参加URLが描かれています。
