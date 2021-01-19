@@ -1,5 +1,7 @@
 # 共同制作AEC2021
 現在進行中の共同制作、「アクエディコラボレーション2021（仮題）」の非公式Wikiです。
+
+
 ![title](https://user-images.githubusercontent.com/58406478/103166984-a6606300-486a-11eb-9b40-0479fc67f2e2.png)
 
 ## 最新情報
@@ -31,3 +33,5 @@
 * 相談・報告：[New勝手に日記BBS「AEC2021開発室」](http://hiyokko.sakura.ne.jp/patio/patio.cgi?read=202&ukey=0)
 * AEC2021制作部（discord）:[新アクエディBBS](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=1)のどこかに参加URLが書いてあります。
 （制作に関わりの無い方の参加はお控えください）
+
+***
