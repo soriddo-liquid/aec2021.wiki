@@ -15,8 +15,7 @@
 数字をクリックするとダウンロード可能なページに移動します。
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [エディターv1.00](https://drive.google.com/file/d/1UqKtIK3oAauY_QMT_j1bHWeAwVW0En7k/view?usp=sharing)
-* [v1.08パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=155)
+* [エディターv1.10](https://drive.google.com/file/d/1KgY7DV-DBXKnZa_ODeliOYbWxYH5Uc2B/view)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
