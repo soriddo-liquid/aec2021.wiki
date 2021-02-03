@@ -15,7 +15,9 @@
 
 ## 締め切り
 特に無し。（2021/1/13現在）
+
 ただしステージの数に関しては締め切りがあるようです。
+
 [スプレッドシート（ワールドマップ）](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=1639104601)をご覧ください。
 
 ## 注意点
