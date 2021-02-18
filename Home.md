@@ -9,7 +9,8 @@
 数字をクリックするとダウンロード可能なページに移動します。
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [エディターv1.12](https://drive.google.com/file/d/1BWvkVFd6cbX7DxHy349IBBTpNOD6bDlQ/view?usp=sharing)
+* [エディターv1.14](https://drive.google.com/file/d/17S-nGoeBjXaDUWSkJTrL27tBvbX5-Ee1/view?usp=sharing
+)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
