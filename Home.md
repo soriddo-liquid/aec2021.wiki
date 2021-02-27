@@ -9,8 +9,9 @@
 数字をクリックするとダウンロード可能なページに移動します。
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [エディターv1.14](https://drive.google.com/file/d/17S-nGoeBjXaDUWSkJTrL27tBvbX5-Ee1/view?usp=sharing
-)
+* [エディターv1.15](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=218)
+
+* [v1.16パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=221)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
