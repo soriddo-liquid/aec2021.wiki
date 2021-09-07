@@ -9,9 +9,7 @@
 数字をクリックするとダウンロード可能なページに移動します。
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [エディターv1.15](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=218)
-
-* [v1.16パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=271&trview=221)
+* [エディターv1.31](https://drive.google.com/file/d/1i1oQF13mzjhpAJTcFxq4UQZ1773HOTH-/view?usp=sharing)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
@@ -20,7 +18,7 @@
 
 ただしステージの数に関しては締め切りがあるようです。
 
-[スプレッドシート（ワールドマップ）](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=1639104601)をご覧ください。
+[スプレッドシート（ワールドマップ）](https://docs.google.com/spreadsheets/d/1adgqAt7ZPUTxwVd1lmKZiX0qpOgIebRlOs1MJK3yhR4/edit#gid=1639104601)をご覧ください。一部ワールドはすでに締め切りました。
 
 ## 注意点
 * コモンパレットは編集禁止です。独自でキャラを作りたい場合、ステージパレットにてお願いします。ただ、有用なシステムやギミックはバージョンアップの際に予告なく追加されることがあります。ご了承ください。
